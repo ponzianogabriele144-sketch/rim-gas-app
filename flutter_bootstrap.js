@@ -43,14 +43,14 @@ _flutter.buildConfig = {"engineRevision":"deb287481e3ce9468f3434937ced4240a70539
 
 // Aggiunge l'hash univoco della build a main.dart.js per evitare cache obsolete su GitHub Pages
 (function () {
-  var ver = ""1479025118" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */";
-  if (!ver || ver.indexOf("{{") !== -1) {
+  var ver = "357090222" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+  if (!ver) {
     ver = String(Date.now());
   }
   if (window._flutter && _flutter.buildConfig && Array.isArray(_flutter.buildConfig.builds)) {
     _flutter.buildConfig.builds.forEach(function (b) {
       if (b.mainJsPath && b.mainJsPath.indexOf("?") === -1) {
-        b.mainJsPath = b.mainJsPath + "?v=" + ver;
+        b.mainJsPath = b.mainJsPath + "?v=" + encodeURIComponent(String(ver));
       }
     });
   }
