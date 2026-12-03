@@ -43,7 +43,7 @@ _flutter.buildConfig = {"engineRevision":"deb287481e3ce9468f3434937ced4240a70539
 
 // Aggiunge l'hash univoco della build a main.dart.js per evitare cache obsolete su GitHub Pages
 (function () {
-  var ver = "404883662" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+  var ver = "3236741223" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
   if (!ver) {
     ver = String(Date.now());
   }
