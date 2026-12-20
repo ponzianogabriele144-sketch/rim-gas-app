@@ -34963,8 +34963,7 @@ aFT:function aFT(a){this.a=a},
 aG0:function aG0(a,b,c){this.a=a
 this.b=b
 this.c=c},
-aFU:function aFU(a,b){this.a=a
-this.b=b},
+aFU:function aFU(a){this.a=a},
 aFV:function aFV(a){this.a=a},
 aFW:function aFW(){},
 aFX:function aFX(){},
@@ -34973,9 +34972,8 @@ aFD:function aFD(a){this.a=a},
 aFE:function aFE(a){this.a=a},
 aFF:function aFF(a){this.a=a},
 aFG:function aFG(a){this.a=a},
-aFH:function aFH(a,b,c){this.a=a
-this.b=b
-this.c=c},
+aFH:function aFH(a,b){this.a=a
+this.b=b},
 aFI:function aFI(a,b){this.a=a
 this.b=b},
 aFp:function aFp(a,b){this.a=a
@@ -128060,56 +128058,55 @@ a4=B.Z(p).i("af<1>")
 o=new B.af(p,new B.aFS(),a4).gv(0)
 a5=new B.aG_()
 n=new B.af(p,new B.aFT(a5),a4).gv(0)
-s=new B.aG0(a6,a5,q)
-m=new B.af(p,new B.aFU(s,a5),a4).gv(0)
+m=new B.af(p,new B.aFU(a5),a4).gv(0)
 l=new B.af(p,new B.aFV(a5),a4).gv(0)
 k=new B.af(p,new B.aFW(),a4).gv(0)
-j=a3.gmI()
-i=B.Z(j).i("af<1>")
-h=B.K(new B.af(j,new B.aFX(),i),i.i("m.E"))
-A.m.ew(h,new B.aFY(a6))
-j=a3.gmI()
-i=B.Z(j).i("af<1>")
-g=B.K(new B.af(j,new B.aFD(s),i),i.i("m.E"))
-A.m.ew(g,new B.aFE(a6))
+s=a3.gmI()
+j=B.Z(s).i("af<1>")
+i=B.K(new B.af(s,new B.aFX(),j),j.i("m.E"))
+A.m.ew(i,new B.aFY(a6))
+s=a3.gmI()
+j=B.Z(s).i("af<1>")
+h=B.K(new B.af(s,new B.aFD(new B.aG0(a6,a5,q)),j),j.i("m.E"))
+A.m.ew(h,new B.aFE(a6))
 a3=a3.gmI()
-j=B.Z(a3).i("af<1>")
-f=B.K(new B.af(a3,new B.aFF(a5),j),j.i("m.E"))
-A.m.ew(f,new B.aFG(a6))
+s=B.Z(a3).i("af<1>")
+g=B.K(new B.af(a3,new B.aFF(a5),s),s.i("m.E"))
+A.m.ew(g,new B.aFG(a6))
 a3=a6.r
-if(a3==="Rimandati")e=g
-else if(a3==="Non Urgenti")e=f
-else{if(a3==="Con Nota")a3=h
-else a3=B.K(new B.af(p,new B.aFH(a6,s,a5),a4),a4.i("m.E"))
-e=a3}a3=a6.r
-d=a3==="Rimandati"
-c=a3==="Non Urgenti"
-a3=d?A.v_:A.C4
+if(a3==="Rimandati")f=h
+else if(a3==="Non Urgenti")f=g
+else{if(a3==="Con Nota")a3=i
+else a3=B.K(new B.af(p,new B.aFH(a6,a5),a4),a4.i("m.E"))
+f=a3}a3=a6.r
+e=a3==="Rimandati"
+d=a3==="Non Urgenti"
+a3=e?A.v_:A.C4
 a4=B.aw(12)
-a5=d?3:0.5
+a5=e?3:0.5
 s=B.aw(12)
 j=B.aw(12)
-i=d?A.nZ:A.BO
-i=B.cC(i,d?1.8:1.2)
-b=d?A.B.eS(0.2):A.a6R
+c=e?A.nZ:A.BO
+c=B.cC(c,e?1.8:1.2)
+b=e?A.B.eS(0.2):A.a6R
 a=B.aw(8)
-b=B.bD(a2,B.bt(A.wp,d?A.B:A.nO,a2,18),A.Q,a2,a2,new B.b4(b,a2,a2,a,a2,a2,A.aj),a2,a2,a2,A.dh,a2,a2,a2)
-a=B.S("Rimandati",1,A.b6,a2,a2,B.aQ(a2,a2,d?A.B:A.nZ,a2,a2,a2,a2,a2,a2,a2,a2,12.5,a2,a2,A.af,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)
-a0=g.length
-a3=B.ae(B.et(!1,A.aA,!0,a4,B.eW(!1,s,!0,B.bD(a2,B.an(B.b([b,A.aJ,B.ae(B.bg(B.b([a,B.S("Nel tempo ("+a0+")",1,A.b6,a2,a2,B.aQ(a2,a2,d?A.B.eS(0.9):A.v_,a2,a2,a2,a2,a2,a2,a2,a2,11,a2,a2,A.c3,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)],a7),A.aB,A.C,A.aD,0,A.Z),1)],a7),A.I,A.C,A.G,0,a2),A.Q,a2,a2,new B.b4(a2,a2,i,j,a2,a2,A.aj),a2,a2,a2,A.e0,a2,a2,a2),a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,new B.aFI(a6,d),a2,a2,a2,a2,a2,a2,a2),A.Q,a3,a5,a2,a2,a2,a2,a2,A.cz),1)
-a4=c?A.hX:A.nR
+b=B.bD(a2,B.bt(A.wp,e?A.B:A.nO,a2,18),A.Q,a2,a2,new B.b4(b,a2,a2,a,a2,a2,A.aj),a2,a2,a2,A.dh,a2,a2,a2)
+a=B.S("Rimandati",1,A.b6,a2,a2,B.aQ(a2,a2,e?A.B:A.nZ,a2,a2,a2,a2,a2,a2,a2,a2,12.5,a2,a2,A.af,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)
+a0=h.length
+a3=B.ae(B.et(!1,A.aA,!0,a4,B.eW(!1,s,!0,B.bD(a2,B.an(B.b([b,A.aJ,B.ae(B.bg(B.b([a,B.S("Nel tempo ("+a0+")",1,A.b6,a2,a2,B.aQ(a2,a2,e?A.B.eS(0.9):A.v_,a2,a2,a2,a2,a2,a2,a2,a2,11,a2,a2,A.c3,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)],a7),A.aB,A.C,A.aD,0,A.Z),1)],a7),A.I,A.C,A.G,0,a2),A.Q,a2,a2,new B.b4(a2,a2,c,j,a2,a2,A.aj),a2,a2,a2,A.e0,a2,a2,a2),a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,new B.aFI(a6,e),a2,a2,a2,a2,a2,a2,a2),A.Q,a3,a5,a2,a2,a2,a2,a2,A.cz),1)
+a4=d?A.hX:A.nR
 a5=B.aw(12)
-s=c?3:0.5
+s=d?3:0.5
 j=B.aw(12)
-i=B.aw(12)
-b=c?A.jf:A.nX
-b=B.cC(b,c?1.8:1.2)
-a=c?A.B.eS(0.2):A.BN
+c=B.aw(12)
+b=d?A.jf:A.nX
+b=B.cC(b,d?1.8:1.2)
+a=d?A.B.eS(0.2):A.BN
 a0=B.aw(8)
-a=B.bD(a2,B.bt(A.oD,c?A.B:A.v0,a2,18),A.Q,a2,a2,new B.b4(a,a2,a2,a0,a2,a2,A.aj),a2,a2,a2,A.dh,a2,a2,a2)
-a0=B.S("Non Urgenti",1,A.b6,a2,a2,B.aQ(a2,a2,c?A.B:A.jf,a2,a2,a2,a2,a2,a2,a2,a2,12.5,a2,a2,A.af,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)
-a1=f.length
-a3=B.an(B.b([a3,A.ee,B.ae(B.et(!1,A.aA,!0,a5,B.eW(!1,j,!0,B.bD(a2,B.an(B.b([a,A.aJ,B.ae(B.bg(B.b([a0,B.S("Contrassegnati ("+a1+")",1,A.b6,a2,a2,B.aQ(a2,a2,c?A.B.eS(0.9):A.hX,a2,a2,a2,a2,a2,a2,a2,a2,11,a2,a2,A.c3,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)],a7),A.aB,A.C,A.aD,0,A.Z),1)],a7),A.I,A.C,A.G,0,a2),A.Q,a2,a2,new B.b4(a2,a2,b,i,a2,a2,A.aj),a2,a2,a2,A.e0,a2,a2,a2),a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,new B.aFJ(a6,c),a2,a2,a2,a2,a2,a2,a2),A.Q,a4,s,a2,a2,a2,a2,a2,A.cz),1)],a7),A.I,A.C,A.G,0,a2)
+a=B.bD(a2,B.bt(A.oD,d?A.B:A.v0,a2,18),A.Q,a2,a2,new B.b4(a,a2,a2,a0,a2,a2,A.aj),a2,a2,a2,A.dh,a2,a2,a2)
+a0=B.S("Non Urgenti",1,A.b6,a2,a2,B.aQ(a2,a2,d?A.B:A.jf,a2,a2,a2,a2,a2,a2,a2,a2,12.5,a2,a2,A.af,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)
+a1=g.length
+a3=B.an(B.b([a3,A.ee,B.ae(B.et(!1,A.aA,!0,a5,B.eW(!1,j,!0,B.bD(a2,B.an(B.b([a,A.aJ,B.ae(B.bg(B.b([a0,B.S("Contrassegnati ("+a1+")",1,A.b6,a2,a2,B.aQ(a2,a2,d?A.B.eS(0.9):A.hX,a2,a2,a2,a2,a2,a2,a2,a2,11,a2,a2,A.c3,a2,a2,!0,a2,a2,a2,a2,a2,a2,a2,a2),a2,a2,a2)],a7),A.aB,A.C,A.aD,0,A.Z),1)],a7),A.I,A.C,A.G,0,a2),A.Q,a2,a2,new B.b4(a2,a2,b,c,a2,a2,A.aj),a2,a2,a2,A.e0,a2,a2,a2),a2,!0,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,a2,new B.aFJ(a6,d),a2,a2,a2,a2,a2,a2,a2),A.Q,a4,s,a2,a2,a2,a2,a2,A.cz),1)],a7),A.I,A.C,A.G,0,a2)
 a4=B.S("Tutti ("+n+")",a2,a2,a2,a2,a2,a2,a2,a2)
 a5=a6.r
 a4=B.uH(a2,a4,a2,new B.aFK(a6),a5==="Tutti",a2)
@@ -128117,15 +128114,15 @@ s=a5==="Da accettare"
 s=B.uH(B.bt(A.lC,s?A.B:A.jm,a2,14),B.S("Da accettare ("+m+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFL(a6),s,A.BD)
 j=a5==="Accettati"
 j=B.uH(B.bt(A.jH,j?A.B:A.cX,a2,14),B.S("Accettati ("+l+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFM(a6),j,A.bI)
-i=a5==="Completati"
-i=B.uH(B.bt(A.es,i?A.B:A.dt,a2,14),B.S("Completati ("+k+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFO(a6),i,A.dY)
+c=a5==="Completati"
+c=B.uH(B.bt(A.es,c?A.B:A.dt,a2,14),B.S("Completati ("+k+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFO(a6),c,A.dY)
 b=a5==="Con Nota"
-b=B.uH(B.bt(A.abB,b?A.B:A.du,a2,14),B.S("Con Nota ("+h.length+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFP(a6),b,A.cp)
+b=B.uH(B.bt(A.abB,b?A.B:A.du,a2,14),B.S("Con Nota ("+i.length+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFP(a6),b,A.cp)
 a5=a5==="Eliminati"
-a3=B.b([r,new B.pF(new B.aA(A.a9i,a3,a2),a2),new B.pF(B.py(B.an(B.b([a4,A.bZ,s,A.bZ,j,A.bZ,i,A.bZ,b,A.bZ,B.uH(B.bt(A.wi,a5?A.B:A.eQ,a2,14),B.S("Eliminati ("+o+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFQ(a6),a5,A.dI)],a7),A.I,A.C,A.G,0,a2),a2,A.O,A.oh,a2,a2,A.bH),a2)],a7)
-a4=e.length
+a3=B.b([r,new B.pF(new B.aA(A.a9i,a3,a2),a2),new B.pF(B.py(B.an(B.b([a4,A.bZ,s,A.bZ,j,A.bZ,c,A.bZ,b,A.bZ,B.uH(B.bt(A.wi,a5?A.B:A.eQ,a2,14),B.S("Eliminati ("+o+")",a2,a2,a2,a2,a2,a2,a2,a2),a2,new B.aFQ(a6),a5,A.dI)],a7),A.I,A.C,A.G,0,a2),a2,A.O,A.oh,a2,a2,A.bH),a2)],a7)
+a4=f.length
 if(a4===0)a3.push(A.bl1)
-else a3.push(new B.LN(A.a9b,new B.LM(new B.Cq(new B.aFR(a6,e,q),a4,!0,!0,!0,0,a2),a2),a2))
+else a3.push(new B.LN(A.a9b,new B.LM(new B.Cq(new B.aFR(a6,f,q),a4,!0,!0,!0,0,a2),a2),a2))
 return B.aZO(A.j_,a3)},
 $S:708}
 B.aFA.prototype={
@@ -128204,7 +128201,7 @@ t.P.a(p)
 s=J.c(p.h(0,"eliminato"),!0)||J.c(p.h(0,"stato"),"Eliminato")
 r=J.c(p.h(0,"completato"),!0)||J.c(p.h(0,"stato"),"Completato")
 q=J.c(p.h(0,"visto"),!0)||p.h(0,"vistoIl")!=null
-return!s&&!r&&!q&&!this.a.$1(p)&&!this.b.$1(p)},
+return!s&&!r&&!q&&!this.a.$1(p)},
 $S:26}
 B.aFV.prototype={
 $1(a){var s,r,q,p=a.dS()
@@ -128299,10 +128296,10 @@ r=J.c(n.h(0,"completato"),!0)||J.c(n.h(0,"stato"),"Completato")
 q=J.c(n.h(0,"visto"),!0)||n.h(0,"vistoIl")!=null
 p=o.a.r
 if(p==="Eliminati")return s
-if(p==="Da accettare")return!s&&!r&&!q&&!o.b.$1(n)&&!o.c.$1(n)
-if(p==="Accettati")return!s&&q&&!r&&!o.c.$1(n)
+if(p==="Da accettare")return!s&&!r&&!q&&!o.b.$1(n)
+if(p==="Accettati")return!s&&q&&!r&&!o.b.$1(n)
 if(p==="Completati")return!s&&r
-return!s&&!o.c.$1(n)},
+return!s&&!o.b.$1(n)},
 $S:26}
 B.aFI.prototype={
 $0(){var s=this.a
